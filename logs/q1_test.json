@@ -1,0 +1,23 @@
+{
+  "q1_mlp_dense": {
+    "params": 1707274,
+    "test_acc": 0.5196
+  },
+  "q1_mlp_local": {
+    "params": 1713034,
+    "test_acc": 0.585
+  },
+  "q1_mlp_big": {
+    "params": 3676682,
+    "test_acc": 0.5235
+  },
+  "q1_mlp_permuted": {
+    "params": 1707274,
+    "test_acc": 0.5249
+  },
+  "q1_mlp_memorisation": {
+    "params": 1707274,
+    "test_acc": 0.4162,
+    "label_noise_rate": 0.2287
+  }
+}

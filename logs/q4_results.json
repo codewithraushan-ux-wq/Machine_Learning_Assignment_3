@@ -1,0 +1,390 @@
+{
+  "representation": "ae_bn256_latents",
+  "svm_subset_size": 10000,
+  "sweep": [
+    {
+      "kernel": "linear",
+      "C": 0.01,
+      "train_acc": 0.515,
+      "val_acc": 0.4584,
+      "sv_frac": 0.567,
+      "fit_seconds": 9.5
+    },
+    {
+      "kernel": "linear",
+      "C": 0.1,
+      "train_acc": 0.5233,
+      "val_acc": 0.4618,
+      "sv_frac": 0.527,
+      "fit_seconds": 16.5
+    },
+    {
+      "kernel": "linear",
+      "C": 1.0,
+      "train_acc": 0.5251,
+      "val_acc": 0.4598,
+      "sv_frac": 0.5189,
+      "fit_seconds": 19.5
+    },
+    {
+      "kernel": "linear",
+      "C": 10.0,
+      "train_acc": 0.5254,
+      "val_acc": 0.4586,
+      "sv_frac": 0.5177,
+      "fit_seconds": 19.9
+    },
+    {
+      "kernel": "linear",
+      "C": 100.0,
+      "train_acc": 0.5258,
+      "val_acc": 0.4584,
+      "sv_frac": 0.5176,
+      "fit_seconds": 20.2
+    },
+    {
+      "kernel": "poly",
+      "C": 0.01,
+      "train_acc": 0.3006,
+      "val_acc": 0.2028,
+      "sv_frac": 1.0,
+      "fit_seconds": 18.3
+    },
+    {
+      "kernel": "poly",
+      "C": 0.1,
+      "train_acc": 0.4575,
+      "val_acc": 0.2548,
+      "sv_frac": 0.9997,
+      "fit_seconds": 18.5
+    },
+    {
+      "kernel": "poly",
+      "C": 1.0,
+      "train_acc": 0.8499,
+      "val_acc": 0.353,
+      "sv_frac": 0.9877,
+      "fit_seconds": 18.0
+    },
+    {
+      "kernel": "poly",
+      "C": 10.0,
+      "train_acc": 0.9865,
+      "val_acc": 0.393,
+      "sv_frac": 0.975,
+      "fit_seconds": 19.3
+    },
+    {
+      "kernel": "poly",
+      "C": 100.0,
+      "train_acc": 0.9994,
+      "val_acc": 0.384,
+      "sv_frac": 0.9689,
+      "fit_seconds": 19.6
+    },
+    {
+      "kernel": "rbf",
+      "C": 0.01,
+      "train_acc": 0.3246,
+      "val_acc": 0.302,
+      "sv_frac": 1.0,
+      "fit_seconds": 18.9
+    },
+    {
+      "kernel": "rbf",
+      "C": 0.1,
+      "train_acc": 0.4697,
+      "val_acc": 0.4048,
+      "sv_frac": 0.9921,
+      "fit_seconds": 14.1
+    },
+    {
+      "kernel": "rbf",
+      "C": 1.0,
+      "train_acc": 0.8469,
+      "val_acc": 0.5146,
+      "sv_frac": 0.9586,
+      "fit_seconds": 11.8
+    },
+    {
+      "kernel": "rbf",
+      "C": 10.0,
+      "train_acc": 0.9989,
+      "val_acc": 0.523,
+      "sv_frac": 0.9699,
+      "fit_seconds": 16.1
+    },
+    {
+      "kernel": "rbf",
+      "C": 100.0,
+      "train_acc": 1.0,
+      "val_acc": 0.5186,
+      "sv_frac": 0.9701,
+      "fit_seconds": 16.0
+    }
+  ],
+  "selected": {
+    "kernel": "rbf",
+    "C": 10.0,
+    "val_acc": 0.523
+  },
+  "test_acc": 0.5271,
+  "pairs": [
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "names": [
+        "cat",
+        "dog"
+      ],
+      "test_errors": 404,
+      "pair_accuracy": 0.398,
+      "n_support_vectors_pair": 1988
+    },
+    {
+      "pair": [
+        1,
+        9
+      ],
+      "names": [
+        "automobile",
+        "truck"
+      ],
+      "test_errors": 343,
+      "pair_accuracy": 0.6305,
+      "n_support_vectors_pair": 1971
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "names": [
+        "bird",
+        "deer"
+      ],
+      "test_errors": 290,
+      "pair_accuracy": 0.423,
+      "n_support_vectors_pair": 1971
+    }
+  ],
+  "clustering": {
+    "silhouette_by_k": {
+      "10": -0.0033,
+      "15": -0.0103,
+      "20": -0.011,
+      "25": -0.0187,
+      "30": -0.0166
+    },
+    "best_k": 10,
+    "test_ari": 0.061,
+    "test_nmi": 0.1093,
+    "hungarian_acc": 0.2351,
+    "per_cluster": [
+      {
+        "cluster": 0,
+        "top": [
+          [
+            "dog",
+            289
+          ],
+          [
+            "cat",
+            162
+          ]
+        ],
+        "total": 842,
+        "purity": 0.3432
+      },
+      {
+        "cluster": 1,
+        "top": [
+          [
+            "truck",
+            246
+          ],
+          [
+            "horse",
+            199
+          ]
+        ],
+        "total": 862,
+        "purity": 0.2854
+      },
+      {
+        "cluster": 2,
+        "top": [
+          [
+            "cat",
+            152
+          ],
+          [
+            "truck",
+            140
+          ]
+        ],
+        "total": 984,
+        "purity": 0.1545
+      },
+      {
+        "cluster": 3,
+        "top": [
+          [
+            "airplane",
+            235
+          ],
+          [
+            "cat",
+            120
+          ]
+        ],
+        "total": 1028,
+        "purity": 0.2286
+      },
+      {
+        "cluster": 4,
+        "top": [
+          [
+            "deer",
+            297
+          ],
+          [
+            "frog",
+            280
+          ]
+        ],
+        "total": 1261,
+        "purity": 0.2355
+      },
+      {
+        "cluster": 5,
+        "top": [
+          [
+            "deer",
+            192
+          ],
+          [
+            "horse",
+            157
+          ]
+        ],
+        "total": 1012,
+        "purity": 0.1897
+      },
+      {
+        "cluster": 6,
+        "top": [
+          [
+            "ship",
+            364
+          ],
+          [
+            "truck",
+            202
+          ]
+        ],
+        "total": 1079,
+        "purity": 0.3373
+      },
+      {
+        "cluster": 7,
+        "top": [
+          [
+            "frog",
+            241
+          ],
+          [
+            "automobile",
+            176
+          ]
+        ],
+        "total": 1181,
+        "purity": 0.2041
+      },
+      {
+        "cluster": 8,
+        "top": [
+          [
+            "airplane",
+            360
+          ],
+          [
+            "ship",
+            204
+          ]
+        ],
+        "total": 852,
+        "purity": 0.4225
+      },
+      {
+        "cluster": 9,
+        "top": [
+          [
+            "cat",
+            140
+          ],
+          [
+            "automobile",
+            135
+          ]
+        ],
+        "total": 899,
+        "purity": 0.1557
+      }
+    ],
+    "per_class_split": [
+      {
+        "class": "airplane",
+        "max_cluster_frac": 0.36,
+        "n_clusters_over_15pct": 3
+      },
+      {
+        "class": "automobile",
+        "max_cluster_frac": 0.176,
+        "n_clusters_over_15pct": 1
+      },
+      {
+        "class": "bird",
+        "max_cluster_frac": 0.249,
+        "n_clusters_over_15pct": 1
+      },
+      {
+        "class": "cat",
+        "max_cluster_frac": 0.162,
+        "n_clusters_over_15pct": 2
+      },
+      {
+        "class": "deer",
+        "max_cluster_frac": 0.297,
+        "n_clusters_over_15pct": 3
+      },
+      {
+        "class": "dog",
+        "max_cluster_frac": 0.289,
+        "n_clusters_over_15pct": 1
+      },
+      {
+        "class": "frog",
+        "max_cluster_frac": 0.28,
+        "n_clusters_over_15pct": 2
+      },
+      {
+        "class": "horse",
+        "max_cluster_frac": 0.199,
+        "n_clusters_over_15pct": 2
+      },
+      {
+        "class": "ship",
+        "max_cluster_frac": 0.364,
+        "n_clusters_over_15pct": 2
+      },
+      {
+        "class": "truck",
+        "max_cluster_frac": 0.246,
+        "n_clusters_over_15pct": 2
+      }
+    ]
+  }
+}

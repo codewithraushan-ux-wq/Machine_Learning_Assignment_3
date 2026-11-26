@@ -1,0 +1,116 @@
+{
+  "params": {
+    "cnn": 1642666,
+    "mlp": 1707274,
+    "cnn_permuted": 1642666,
+    "mlp_permuted": 1707274
+  },
+  "test": {
+    "cnn_clean": {
+      "acc": 0.7335,
+      "mean_conf": 0.9448,
+      "mean_conf_correct": 0.97,
+      "mean_conf_error": 0.8754,
+      "n_errors": 2665,
+      "n": 10000
+    },
+    "cnn_permuted": {
+      "acc": 0.4476,
+      "mean_conf": 0.8863,
+      "mean_conf_correct": 0.9249,
+      "mean_conf_error": 0.8549,
+      "n_errors": 5524,
+      "n": 10000
+    },
+    "mlp_clean": {
+      "acc": 0.5196,
+      "mean_conf": 0.8102,
+      "mean_conf_correct": 0.8772,
+      "mean_conf_error": 0.7377,
+      "n_errors": 4804,
+      "n": 10000
+    },
+    "mlp_permuted": {
+      "acc": 0.5249,
+      "mean_conf": 0.8127,
+      "mean_conf_correct": 0.8783,
+      "mean_conf_error": 0.7402,
+      "n_errors": 4751,
+      "n": 10000
+    }
+  },
+  "translation": {
+    "shift_0": {
+      "cnn": {
+        "acc": 0.7335,
+        "mean_conf": 0.9448,
+        "mean_conf_correct": 0.97,
+        "mean_conf_error": 0.8754,
+        "n_errors": 2665,
+        "n": 10000
+      },
+      "mlp": {
+        "acc": 0.5196,
+        "mean_conf": 0.8102,
+        "mean_conf_correct": 0.8772,
+        "mean_conf_error": 0.7377,
+        "n_errors": 4804,
+        "n": 10000
+      }
+    },
+    "shift_2": {
+      "cnn": {
+        "acc": 0.5455,
+        "mean_conf": 0.9292,
+        "mean_conf_correct": 0.9578,
+        "mean_conf_error": 0.8948,
+        "n_errors": 4545,
+        "n": 10000
+      },
+      "mlp": {
+        "acc": 0.2598,
+        "mean_conf": 0.7631,
+        "mean_conf_correct": 0.8031,
+        "mean_conf_error": 0.7491,
+        "n_errors": 7402,
+        "n": 10000
+      }
+    },
+    "shift_4": {
+      "cnn": {
+        "acc": 0.394,
+        "mean_conf": 0.9105,
+        "mean_conf_correct": 0.9458,
+        "mean_conf_error": 0.8875,
+        "n_errors": 6060,
+        "n": 10000
+      },
+      "mlp": {
+        "acc": 0.1755,
+        "mean_conf": 0.7532,
+        "mean_conf_correct": 0.7785,
+        "mean_conf_error": 0.7479,
+        "n_errors": 8245,
+        "n": 10000
+      }
+    },
+    "shift_6": {
+      "cnn": {
+        "acc": 0.2783,
+        "mean_conf": 0.906,
+        "mean_conf_correct": 0.9303,
+        "mean_conf_error": 0.8967,
+        "n_errors": 7217,
+        "n": 10000
+      },
+      "mlp": {
+        "acc": 0.1568,
+        "mean_conf": 0.7219,
+        "mean_conf_correct": 0.7386,
+        "mean_conf_error": 0.7187,
+        "n_errors": 8432,
+        "n": 10000
+      }
+    }
+  }
+}

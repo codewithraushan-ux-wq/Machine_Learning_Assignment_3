@@ -1,0 +1,13 @@
+{
+  "seed": 260006,
+  "seed_derivation": "numeric characters of roll number p26cs0006, in order: 2,6,0,0,0,6",
+  "batch_size": 128,
+  "optimizer": "adam",
+  "lr": 0.001,
+  "mlp_epochs": 20,
+  "memorisation_epochs": 40,
+  "cnn_epochs": 20,
+  "autoencoder_epochs": 20,
+  "label_noise_rate": 0.25,
+  "notes": "One shared schedule for every comparison so training budget is identical within each question. Epoch counts were locked after the timing benchmark (logs/bench_times.json): 20 epochs reach a clear MLP plateau and a usable CNN accuracy on this hardware."
+}

@@ -1,0 +1,22 @@
+{
+  "mlp_dense": {
+    "params": 1707274,
+    "epoch_seconds": 3.7,
+    "val_acc_epoch1": 0.452
+  },
+  "mlp_big": {
+    "params": 3676682,
+    "epoch_seconds": 7.7,
+    "val_acc_epoch1": 0.4534
+  },
+  "mlp_local": {
+    "params": 1713034,
+    "epoch_seconds": 5.6,
+    "val_acc_epoch1": 0.5238
+  },
+  "cnn": {
+    "params": 1642666,
+    "epoch_seconds": 62.6,
+    "val_acc_epoch1": 0.6004
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sigma": 0.5,
+  "ae_stats": {
+    "16": {
+      "params": 528403,
+      "val_mse_final": 0.26284
+    },
+    "64": {
+      "params": 1314883,
+      "val_mse_final": 0.12287
+    },
+    "256": {
+      "params": 4460803,
+      "val_mse_final": 0.04967
+    }
+  },
+  "selected_bottleneck": 256,
+  "test_mse_selected": 0.04957,
+  "dae_params": 4460803,
+  "classification": {
+    "clean_test": 0.7335,
+    "corrupted_test": 0.3785,
+    "clean_ae_recon": 0.578,
+    "dae_recon": 0.5819
+  },
+  "probes": {
+    "ae_bn16": {
+      "best_C": 1.0,
+      "val_acc": 0.3442,
+      "test_acc": 0.3441
+    },
+    "ae_bn64": {
+      "best_C": 10.0,
+      "val_acc": 0.3856,
+      "test_acc": 0.3888
+    },
+    "ae_bn256": {
+      "best_C": 10.0,
+      "val_acc": 0.4928,
+      "test_acc": 0.4968
+    },
+    "dae": {
+      "best_C": 1.0,
+      "val_acc": 0.5194,
+      "test_acc": 0.5211
+    }
+  }
+}
